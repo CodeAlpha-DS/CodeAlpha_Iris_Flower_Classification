@@ -1,0 +1,5 @@
+Model,Test Accuracy,Test Accuracy (%)
+Logistic Regression,0.9333333333333333,93.33
+K-Nearest Neighbors,0.9333333333333333,93.33
+Support Vector Machine,0.9666666666666667,96.67
+Random Forest,0.9,90.0
